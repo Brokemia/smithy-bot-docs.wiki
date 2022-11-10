@@ -21,4 +21,5 @@ Emerald Brass Bar: Emerald + Brass Bar
 Emerald Gold Bar: Emerald + Gold Bar
 
 Goloid Bar: Electrum Bar + Copper Bar
-&nbsp;&nbsp;&nbsp;&nbsp;OR Silver Bar + Copper Bar + Gold Bar (Requires a 3-ingot alloy template)
+
+Goloid Bar: Silver Bar + Copper Bar + Gold Bar (Requires a 3-ingot alloy template)
